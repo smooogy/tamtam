@@ -1,0 +1,123 @@
+++ Update File: src/components/FindCompanies.tsx
+import { useState } from 'react'
+import './FindCompanies.css'
+import './MainContent.css'
+import { Icons } from './Icons'
+
+type SearchTab = 'search' | 'criteria' | 'lookalike' | 'crm'
+
+const FindCompanies = () => {
+  const [activeTab, setActiveTab] = useState<SearchTab>('search')
+  const [searchQuery, setSearchQuery] = useState('')
+
+  const quickStarts = [
+    {
+      id: 1,
+      iconType: 'brand' as const,
+      title: 'Find companies similar to Adobe',
+      meta: '~1.2k results',
+    },
+    {
+      id: 2,
+      iconType: 'search' as const,
+      title: 'Run ICP: France',
+      meta: '',
+    },
+    {
+      id: 3,
+      iconType: 'clock' as const,
+      title: 'All in France  ·  +200 employees',
+      meta: '+ 3 filters',
+    },
+  ]
+
+  return (
+    <div className="main-content find-search-page">
+      <div className="search-page-wrapper">
+        <div className="search-card">
+          <div className="search-tabs-row">
+            <button
+              className={`search-tab ${activeTab === 'search' ? 'active' : ''}`}
+              onClick={() => setActiveTab('search')}
+            >
+              <Icons.Search size={14} />
+              <span>Search</span>
+            </button>
+            <button
+              className={`search-tab ${activeTab === 'criteria' ? 'active' : ''}`}
+              onClick={() => setActiveTab('criteria')}
+            >
+              <Icons.Filter size={14} />
+              <span>By criteria</span>
+            </button>
+            <button
+              className={`search-tab ${activeTab === 'lookalike' ? 'active' : ''}`}
+              onClick={() => setActiveTab('lookalike')}
+            >
+              <Icons.Grid size={14} />
+              <span>Find lookalike</span>
+            </button>
+            <button
+              className={`search-tab ${activeTab === 'crm' ? 'active' : ''}`}
+              onClick={() => setActiveTab('crm')}
+            >
+              <Icons.Upload size={14} />
+              <span>From CRM/file</span>
+            </button>
+          </div>
+
+          <div className="search-input-row">
+            <div className="search-input-wrapper">
+              <span className="search-input-icon">
+                <Icons.Search size={16} />
+              </span>
+              <input
+                type="text"
+                className="search-main-input"
+                placeholder="Search companies by name, industry, size..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+              />
+            </div>
+            <button className="search-main-button">
+              <span>Search</span>
+              <Icons.Search size={14} />
+            </button>
+          </div>
+
+          <div className="search-quickstarts">
+            <div className="search-quickstarts-title">Quick starts</div>
+
+            <div className="search-quickstart-list">
+              {quickStarts.map((item) => (
+                <button key={item.id} className="quickstart-row">
+                  <div className="quickstart-left">
+                    <div
+                      className={`quickstart-icon quickstart-icon-${item.iconType}`}
+                    >
+                      {item.iconType === 'brand' && <span>A</span>}
+                      {item.iconType === 'search' && <Icons.Search size={14} />}
+                      {item.iconType === 'clock' && <Icons.Calendar size={14} />}
+                    </div>
+                    <div className="quickstart-text">
+                      <span className="quickstart-title">{item.title}</span>
+                      {item.meta && (
+                        <span className="quickstart-meta">{item.meta}</span>
+                      )}
+                    </div>
+                  </div>
+                  <Icons.ChevronDown size={14} className="quickstart-chevron" />
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default FindCompanies
+
+
+

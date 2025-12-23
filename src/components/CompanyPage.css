@@ -1,0 +1,811 @@
+.company-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f5f5;
+  overflow-y: auto;
+}
+
+.company-page-back-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 40px;
+  padding-top: 21px;
+  padding-bottom: 4px;
+  background-color: rgba(255, 255, 255, 1);
+  cursor: pointer;
+  color: #6f6f77;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-page-back-link:hover {
+  color: #18181b;
+}
+
+.company-page-header {
+  background-color: white;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.company-page-header-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+.company-page-image {
+  width: 49px;
+  height: 49px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.company-page-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.company-page-icon {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 500;
+  color: white;
+}
+
+.company-page-title-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.company-page-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #18181b;
+  margin: 0;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-page-type {
+  font-size: 14px;
+  color: #18181b;
+  font-family: 'TWK Lausanne', sans-serif;
+  font-weight: 400;
+}
+
+.company-page-header-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.company-page-action-button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 8px;
+  background-color: white;
+  border: 1px solid #dadadd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 350;
+  color: #18181b;
+  cursor: pointer;
+  box-shadow: 0px 1px 4px 0px rgba(12, 12, 13, 0.05);
+  font-family: 'TWK Lausanne', sans-serif;
+  transition: background-color 0.2s;
+}
+
+.company-page-action-button:hover {
+  background-color: #f5f5f5;
+}
+
+.company-page-action-button.primary {
+  background-color: rgba(41, 67, 169, 0.1);
+  color: #2943a9;
+  border: none;
+}
+
+.company-page-action-button.primary:hover {
+  background-color: rgba(41, 67, 169, 0.15);
+}
+
+.company-page-nav {
+  background-color: white;
+  border-bottom: 0.5px solid #dadadd;
+  display: flex;
+  gap: 4px;
+  padding: 14px 40px 0;
+  padding-top: 14px;
+  overflow: visible;
+}
+
+.company-page-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  padding-bottom: 16px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  color: #6f6f77;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.2s;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-page-nav-item:hover {
+  color: #18181b;
+}
+
+.company-page-nav-item.active {
+  color: #18181b;
+  border-bottom-color: #111115;
+  background-color: transparent;
+}
+
+.company-page-content {
+  flex: 1;
+  padding: 16px 16px;
+  overflow-y: auto;
+}
+
+.company-page-overview {
+  display: grid;
+  grid-template-columns: 1fr 306px;
+  gap: 28px;
+  max-width: 1200px;
+}
+
+.company-page-overview-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.fit-score-card {
+  background-color: white;
+  border: 1px solid #dadadd;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.fit-score-content {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+}
+
+.fit-score-circle {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+}
+
+.fit-score-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.fit-score-bg {
+  stroke: #e5e5e5;
+}
+
+.fit-score-progress {
+  stroke: #328756;
+  transition: stroke-dashoffset 0.3s ease;
+}
+
+.fit-score-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 10px;
+  font-weight: 500;
+  color: #18181b;
+  font-family: 'Inter', sans-serif;
+}
+
+.fit-score-info {
+  flex: 1;
+}
+
+.fit-score-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6f6f77;
+  margin: 0 0 8px 0;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.fit-score-description {
+  font-size: 14px;
+  font-weight: 350;
+  color: #18181b;
+  margin: 0;
+  line-height: 1.5;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.key-people-section {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.key-people-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #18181b;
+  margin: 0;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.key-people-table {
+  background-color: white;
+  border: 1px solid #eceef0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 1px 4px 0px rgba(0, 0, 0, 0.04);
+}
+
+.key-people-table-content {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.key-people-table-content thead {
+  background-color: white;
+}
+
+.key-people-table-content th {
+  padding: 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: #5a6e7f;
+  font-family: 'Inter', sans-serif;
+  border-right: 1px solid #e9e9ec;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.key-people-table-content th:last-child {
+  border-right: none;
+}
+
+.key-people-table-content td {
+  padding: 16px;
+  font-size: 14px;
+  color: #18181b;
+  font-family: 'TWK Lausanne', sans-serif;
+  font-weight: 350;
+  border-right: 1px solid #e9e9ec;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.key-people-table-content td:last-child {
+  border-right: none;
+}
+
+.key-people-table-content tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.key-person-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.key-person-avatar {
+  width: 33px;
+  height: 33px;
+  border-radius: 100px;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  color: #666;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.key-person-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 100px;
+}
+
+.persona-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.persona-tag {
+  background-color: #e9e9ec;
+  padding: 3px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 350;
+  color: #18181b;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.country-flag {
+  font-size: 16px;
+}
+
+/* Company People Tab (contacts table) */
+.company-people-toolbar {
+  margin-top: 0;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.company-people-table-wrapper {
+  margin-top: 4px;
+}
+
+.company-people-table .company-people-row:hover .add-as-lead-button {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.company-people-actions-col {
+  text-align: right;
+  width: 140px;
+}
+
+.add-as-lead-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: white;
+  font-size: 12px;
+  font-weight: 500;
+  color: #1e3a8a;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.add-as-lead-button:hover {
+  background-color: #eff6ff;
+  border-color: #1e3a8a;
+}
+
+.company-people-contact-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.company-people-name {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.company-people-company {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.company-people-setup-card {
+  background-color: #f9fafb;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 20px 20px 18px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  max-width: 580px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.company-people-card-header {
+  max-width: 520px;
+  margin: 0 auto 16px;
+}
+
+.company-people-card-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.company-people-card-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+.company-people-card-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.company-people-control {
+  width: 100%;
+}
+
+.company-people-control-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.company-people-control-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.company-people-persona-segmented,
+.company-people-tier-segmented {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 999px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+}
+
+.company-people-segment {
+  border: none;
+  background: transparent;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: #374151;
+  cursor: pointer;
+}
+
+.company-people-segment.active {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.company-people-control-help {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.company-people-scope {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+  margin-bottom: 14px;
+}
+
+.company-people-scope-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 4px;
+}
+
+.company-people-scope-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.company-people-scope-list li + li {
+  margin-top: 2px;
+}
+
+.company-people-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.company-people-generate-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background-color: #1e3a8a;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  align-self: center;
+}
+
+.company-people-generate-button:hover {
+  background-color: #1e40af;
+}
+
+.company-people-card-footer {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.company-people-secondary-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+.company-people-link-button {
+  border: none;
+  padding: 0;
+  background: none;
+  font-size: 12px;
+  color: #4b5563;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.company-people-link-button:hover {
+  color: #111827;
+}
+
+.company-people-active-context {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.company-people-active-label {
+  font-weight: 500;
+}
+
+.company-people-card-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background-color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  color: #4b5563;
+}
+
+.company-people-filter-chips {
+  display: flex;
+  gap: 8px;
+  margin-left: 12px;
+}
+
+.company-people-filter-chip {
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.company-people-filter-chip:hover {
+  background-color: #f3f4f6;
+}
+
+.company-people-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: #4b5563;
+  justify-content: center;
+}
+
+.company-people-loading-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: #9ca3af;
+  animation: companyPeoplePulse 1s ease-in-out infinite;
+}
+
+@keyframes companyPeoplePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.4;
+  }
+}
+
+.company-people-add-leads-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  font-size: 13px;
+  font-weight: 500;
+  color: #9ca3af;
+  cursor: default;
+}
+
+.company-people-add-leads-button svg {
+  color: #d1d5db;
+}
+
+.company-people-add-leads-button:disabled {
+  opacity: 1;
+}
+
+.company-page-overview-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.company-information-card {
+  background-color: white;
+  border: 1px solid #dadadd;
+  border-radius: 4px;
+  padding: 21px 20px;
+  position: sticky;
+  top: 0;
+}
+
+.company-information-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6f6f77;
+  margin: 0 0 24px 0;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-information-description {
+  font-size: 14px;
+  font-weight: 350;
+  color: #18181b;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-information-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.company-information-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 16px;
+}
+
+.company-information-item-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #18181b;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-information-value {
+  font-size: 14px;
+  font-weight: 400;
+  color: #6f6f77;
+  font-family: 'TWK Lausanne', sans-serif;
+}
+
+.company-information-divider {
+  height: 1px;
+  background-color: #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.company-information-linkedin {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6f6f77;
+  font-family: 'TWK Lausanne', sans-serif;
+  cursor: pointer;
+}
+
+.company-information-linkedin:hover {
+  color: #18181b;
+}
+
+.company-page-tab-content {
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 1200px) {
+  .company-page-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .company-information-card {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .company-page-header {
+    padding: 16px;
+  }
+
+  .company-page-nav {
+    padding: 0 16px;
+  }
+
+  .company-page-content {
+    padding: 16px;
+  }
+
+  .company-page-header-content {
+    gap: 12px;
+  }
+
+  .company-page-image {
+    width: 40px;
+    height: 40px;
+  }
+
+  .company-page-name {
+    font-size: 16px;
+  }
+}
